@@ -6,6 +6,8 @@ PICO-TERM transforms the Vicharak Shrike-Fi development board into a self-contai
 
 ---
 
+![pico-term screenshot](pico_term.png)
+
 ## Overview & The Nostalgic Factor
 
 In the late 1970s and 1980s, engineers and hobbyists interacted with single-board microcontrollers—like the Intel 8031/8051 running **MCS-51 BASIC**—by hooking up a dumb serial terminal over RS-232. Powering on the board greeted you with a blinking cursor and a `READY >` prompt. You didn't wait for toolchains to compile or link; you typed line-numbered statements directly into memory, listed your code, poked hardware registers live, and watched results appear instantaneously on a cathode-ray tube.
